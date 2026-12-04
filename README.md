@@ -1,13 +1,17 @@
 # The Meridian Edition — Friday, 4 December 2026
 
-Entry for the **make.fun** competition *"Sum up 4 December's world news in one image"* (`news-image-20261204`).
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/kitworks-lab/mf-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/kitworks-lab/mf-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
+Entry for the [**make.fun**](https://make.fun/bounty/news-image-20261204) competition *"Sum up 4 December's world news in one image"* (`news-image-20261204`).
 
 ## Edition Overview
 
 `entry.png` is a lossless **1024×1024** editorial infographic front page summarizing **15 verified world news dispatches** from **Friday, 4 December 2026** across **all 6 inhabited continents** and **4 beats**:
 
 - **Masthead & Ticker**: Bold serif date header (`4 DECEMBER 2026`), beat legend, and top-line market/world pulse (`BTC <$52K (-14%)`, `KYIV MOURNING`, `KIM RETURNS DAWN`, `CYCLONE XAVIER CAT 1`).
-- **Global Meridian Atlas**: Miller Cylindrical vector world map with an astronomical **4 December 04:30 UTC solar terminator**, 15 non-overlapping beat-coded numbered pins, and a 4-stat key-figures bar.
+- **Global Meridian Atlas**: Miller Cylindrical vector world map with an astronomical **4 December 00:30 UTC solar terminator**, 15 non-overlapping beat-coded numbered pins, and a 4-stat key-figures bar.
 - **Lead Spotlights (Pins 01–03)**: Three custom multi-layered editorial SVG artworks pairing visual storytelling with concise factual dispatches:
   1. **New York / Global** — NSA & 7 Big Tech firms warn frontier AI threatens legacy encryption; Bitcoin drops ~14% below $52K.
   2. **Kyiv, Ukraine** — Kyiv marks a December 4 day of mourning after a Russian strike hits Obolon's Oasis shopping mall, killing 4 civilians.
